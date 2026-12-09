@@ -6,7 +6,7 @@
 
 To practise creating relational database tables in MySQL, applying column-level and table-level constraints, inserting sample records, and verifying the results using MySQL Workbench.
 
-## 2. Environment
+## 2. Environment.
 
 | Component | Details |
 |---|---|
